@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Explore group membership">
+<rect x="1" y="1" width="638" height="298" rx="24" fill="#10191f" stroke="#32424c" stroke-width="2"/>
+<path d="M27 89H613" stroke="#32424c" stroke-width="1"/>
+<rect x="29" y="24" width="49" height="49" rx="12" fill="#203b3a"/>
+<g transform="translate(30 25)" fill="none" stroke="#8fe0cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="15" r="7"/><path d="M4 37v-5a13 13 0 0 1 26 0v5 M33 8a7 7 0 0 1 0 14 M35 26a11 11 0 0 1 8 11"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="94" y="55" font-size="17" font-weight="700" letter-spacing="3" fill="#8fe0cc">MEMBERS</text>
+<text x="610" y="55" text-anchor="end" font-size="15" fill="#a5b6be">05 / 06</text>
+<text x="29" y="139" font-size="29" font-weight="700" fill="#f3f7f7">Explore group membership</text>
+<text x="29" y="184" font-size="21" fill="#bed0d6">Export members visible to your account.</text>
+<text x="29" y="214" font-size="21" fill="#bed0d6">Availability is controlled by Telegram.</text>
+<text x="29" y="269" font-size="16" letter-spacing="3" font-weight="700" fill="#8fe0cc">TEGAH</text>
+<path d="M535 263h75" stroke="#8fe0cc" stroke-width="2"/>
+</g></svg>
