@@ -1,0 +1,9 @@
+*.apk
+*.exe
+*.zip
+*.session
+*.db
+*.sqlite*
+.env*
+*.key
+*.jks
